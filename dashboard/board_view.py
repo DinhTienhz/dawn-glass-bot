@@ -2457,6 +2457,7 @@ function render(d){
   const gxList=gx.listings||[];
   const gxSales=gx.sales||[];
   const gxf=v=>(v==null||v===''||!Number.isFinite(Number(v)))?'—':Number(v).toLocaleString('vi-VN',{maximumFractionDigits:6});
+  const gxUnit=v=>(v==null||v===''||!Number.isFinite(Number(v)))?'—':Number(v).toLocaleString('vi-VN',{maximumFractionDigits:4});
   const gxCdRem=Number(gx.cooldown_remaining_s||0);
   const gxSwRem=Number(gx.sale_wait_remaining_s||0);
   const gxStatusBadge=gx.paused?'<span class="badge bad">PAUSED</span>':(gx.floor_anomaly?'<span class="badge bad">FLOOR ANOMALY</span>':(gx.last_error?'<span class="badge bad">LỖI</span>':(gxSwRem>0?`<span class="badge info">CHỜ BÁN ${dur(gxSwRem)}</span>`:(gxCdRem>0?`<span class="badge warn">COOLDOWN ${dur(gxCdRem)}</span>`:(gx.last_sync_at?'<span class="badge ok">OK</span>':'<span class="badge">CHƯA SYNC</span>')))));
@@ -2487,7 +2488,7 @@ function render(d){
       const st=String(x.status||'open').toLowerCase();
       const badge=st==='open'?'<span class="badge ok">OPEN</span>':(st==='sold'?'<span class="badge info">SOLD</span>':(st==='unknown_missing'?'<span class="badge bad">MISSING</span>':(st==='released'?'<span class="badge warn">RELEASED</span>':'<span class="badge warn">CANCELED</span>')));
       const title=`${tsFmt(x.listed_at)} · ${num(x.gold)}g @ ${gxf(x.price)} DAWN (${gxf(x.unit_price)} DAWN/g) · sàn lúc list ${gxf(x.floor_unit_at_listing)} · ${st}${x.sold_at?' · bán '+tsFmt(x.sold_at):''}${x.net_dawn!=null?' · net '+gxf(x.net_dawn)+' DAWN':''}`;
-      return `<div class="srow" title="${attr(title)}"><span class="sl"><span class="mono muted">${tsFmt(x.listed_at)}</span> <b>${num(x.gold)}g</b> <span class="muted">@ ${gxf(x.unit_price)}/g</span> ${badge}</span><span class="sr"><b>${gxf(x.price)} DAWN</b></span></div>`;
+      return `<div class="srow" title="${attr(title)}"><span class="sl"><span class="mono muted">${tsFmt(x.listed_at)}</span> ${badge} <b>${num(x.gold)}g</b> <span class="muted">@ ${gxUnit(x.unit_price)}/g</span></span><span class="sr"><b>${gxf(x.price)} DAWN</b></span></div>`;
     }).join('')+`</div>`;
   }else{
     h+=`<div class="empty">Chưa có lệnh Gold nào được list.</div>`;
@@ -2515,7 +2516,7 @@ function render(d){
   if(gxSales.length){
     h+=`<div class="sublist" id="gx-sold-list">`+gxSales.map(s=>{
       const title=`${tsFmt(s.sold_at)} · bán ${num(s.gold)}g @ ${gxf(s.unit_price)} DAWN/g → ${gxf(s.price)} DAWN gross · phí ${gxf(s.fee_dawn)} · net ${gxf(s.net_dawn)} DAWN · id ${s.id}`;
-      return `<div class="srow" title="${attr(title)}"><span class="sl"><span class="mono muted">${tsFmt(s.sold_at)}</span> <b>${num(s.gold)}g</b> <span class="muted">@ ${gxf(s.unit_price)}/g</span></span><span class="sr"><b class="sold-gold">+${gxf(s.net_dawn)} DAWN</b></span></div>`;
+      return `<div class="srow" title="${attr(title)}"><span class="sl"><span class="mono muted">${tsFmt(s.sold_at)}</span> <b>${num(s.gold)}g</b> <span class="muted">@ ${gxUnit(s.unit_price)}/g</span></span><span class="sr"><b class="sold-gold">+${gxf(s.net_dawn)} DAWN</b></span></div>`;
     }).join('')+`</div>`;
   }else{
     h+=`<div class="empty">Chưa có lệnh Gold nào khớp bán.</div>`;
