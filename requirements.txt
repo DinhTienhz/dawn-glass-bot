@@ -1,0 +1,4 @@
+websockets>=15.0,<16.0
+# Optional: much faster/standard SIWE signing. Without it the bot uses a
+# pure-Python secp256k1 implementation in wallet_auth.py.
+# eth-account>=0.13

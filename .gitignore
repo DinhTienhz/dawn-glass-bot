@@ -1,0 +1,42 @@
+# Secrets and personal configuration
+.env
+.env.*
+*.key
+*.pem
+account.json
+session.json
+wallet.key
+secrets/
+config.local.json
+
+# Runtime state and logs
+bot/state/
+bot/logs/
+state/
+logs/
+chrome-profile/
+.browser-profile/
+
+# Backups and extracted archives
+backups/
+*.bak
+*.bak_*
+*.tgz
+*.tar.gz
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

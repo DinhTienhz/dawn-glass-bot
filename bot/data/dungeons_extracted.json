@@ -1,0 +1,476 @@
+{
+ "maps": {
+  "RB-01": {
+   "id": "RB-01",
+   "name": "Dew Nursery",
+   "levelRange": "9-12",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "rootglass-rb-01",
+     "kind": "encounter",
+     "name": "Dew Nursery",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "mossling",
+      "mossling",
+      "dewcap",
+      "glasswing_nibbler"
+     ]
+    }
+   ]
+  },
+  "RB-02": {
+   "id": "RB-02",
+   "name": "Needle Gallery",
+   "levelRange": "9-12",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "rootglass-rb-02",
+     "kind": "encounter",
+     "name": "Needle Gallery",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "glasswing_needle",
+      "glasswing_needle",
+      "rootsnare",
+      "glasswing_prism"
+     ]
+    }
+   ]
+  },
+  "RB-03": {
+   "id": "RB-03",
+   "name": "Shattering Lane",
+   "levelRange": "9-12",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "rootglass-rb-03",
+     "kind": "encounter",
+     "name": "Shattering Lane",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "glasswing_crasher",
+      "mossling",
+      "mossling",
+      "wickroot",
+      "glasswing_needle"
+     ]
+    }
+   ]
+  },
+  "RB-04": {
+   "id": "RB-04",
+   "name": "Old Wickroot",
+   "levelRange": "9-12",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "rootglass-rb-04",
+     "kind": "encounter",
+     "name": "Old Wickroot",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "old_wickroot",
+      "dewcap",
+      "dewcap",
+      "glasswing_prism"
+     ]
+    }
+   ]
+  },
+  "RB-05": {
+   "id": "RB-05",
+   "name": "Broodmother's Nest",
+   "levelRange": "9-12",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "rootglass-rb-05",
+     "kind": "encounter",
+     "name": "Broodmother Vitralis",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "broodmother_vitralis",
+      "glasswing_nibbler",
+      "dewcap"
+     ]
+    }
+   ]
+  },
+  "AV-01": {
+   "id": "AV-01",
+   "name": "Resin Vestibule",
+   "levelRange": "19-22",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "amberheart-av-01",
+     "kind": "encounter",
+     "name": "Resin Vestibule",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "sapling_husk",
+      "sapling_husk",
+      "amber_spitter",
+      "barkmaw_pup"
+     ]
+    }
+   ]
+  },
+  "AV-02": {
+   "id": "AV-02",
+   "name": "Ember Reservoir",
+   "levelRange": "19-22",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "amberheart-av-02",
+     "kind": "encounter",
+     "name": "Ember Reservoir",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "amber_spitter",
+      "amber_spitter",
+      "sapcaller",
+      "barkmaw_stalker"
+     ]
+    }
+   ]
+  },
+  "AV-03": {
+   "id": "AV-03",
+   "name": "Vaulted Kennels",
+   "levelRange": "19-22",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "amberheart-av-03",
+     "kind": "encounter",
+     "name": "Vaulted Kennels",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "barkmaw_howler",
+      "barkmaw_stalker",
+      "barkmaw_pup",
+      "resin_warden"
+     ]
+    }
+   ]
+  },
+  "AV-04": {
+   "id": "AV-04",
+   "name": "The Warden's Seal",
+   "levelRange": "19-22",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "amberheart-av-04",
+     "kind": "encounter",
+     "name": "The Warden's Seal",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "amberheart_warden",
+      "sapcaller",
+      "amber_spitter"
+     ]
+    }
+   ]
+  },
+  "AV-05": {
+   "id": "AV-05",
+   "name": "Amberheart Crucible",
+   "levelRange": "19-22",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "amberheart-av-05",
+     "kind": "encounter",
+     "name": "The Amberheart Matron",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "amberheart_matron",
+      "sapcaller",
+      "amber_spitter"
+     ]
+    }
+   ]
+  },
+  "CS-01": {
+   "id": "CS-01",
+   "name": "Silent Courtyard",
+   "levelRange": "28-30",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "crownless-cs-01",
+     "kind": "encounter",
+     "name": "Silent Courtyard",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "hushhorn_grazer",
+      "hushhorn_grazer",
+      "hushhorn_bellower",
+      "pale_witness"
+     ]
+    }
+   ]
+  },
+  "CS-02": {
+   "id": "CS-02",
+   "name": "Procession Hall",
+   "levelRange": "28-30",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "crownless-cs-02",
+     "kind": "encounter",
+     "name": "Procession Hall",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "hushhorn_warden",
+      "hushhorn_seer",
+      "memory_leech",
+      "memory_leech",
+      "pale_witness"
+     ]
+    }
+   ]
+  },
+  "CS-03": {
+   "id": "CS-03",
+   "name": "Hall of Revisions",
+   "levelRange": "28-30",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "crownless-cs-03",
+     "kind": "encounter",
+     "name": "Hall of Revisions",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "remnant_scribe",
+      "remnant_scribe",
+      "blank_cantor",
+      "hushhorn_grazer",
+      "hushhorn_grazer"
+     ]
+    }
+   ]
+  },
+  "CS-04": {
+   "id": "CS-04",
+   "name": "The Unremembered Guide",
+   "levelRange": "28-30",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "crownless-cs-04",
+     "kind": "encounter",
+     "name": "The Unremembered Guide",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "unremembered_guide",
+      "hushhorn_warden",
+      "memory_leech",
+      "memory_leech"
+     ]
+    }
+   ]
+  },
+  "CS-05": {
+   "id": "CS-05",
+   "name": "Crownless Throne",
+   "levelRange": "28-30",
+   "spawn": {
+    "x": 12,
+    "y": 15
+   },
+   "entities": [
+    {
+     "id": "crownless-cs-05",
+     "kind": "encounter",
+     "name": "The Crownless Stag",
+     "position": {
+      "x": 12,
+      "y": 9
+     },
+     "dungeonEncounterTypes": [
+      "crownless_stag",
+      "hushhorn_seer",
+      "pale_witness"
+     ]
+    }
+   ]
+  }
+ },
+ "dungeons": {
+  "rootglass": {
+   "entranceMap": "MW-06",
+   "npcId": "rootglass_warden",
+   "enterCommand": "world.enter_rootglass",
+   "exitCommand": "world.leave_dungeon",
+   "keys": [
+    "rootglass_initiate_key",
+    "rootglass_burrow_key"
+   ],
+   "questKey": "first_rootglass_key",
+   "expeditionQuest": "rootglass_expedition",
+   "rooms": [
+    "RB-01",
+    "RB-02",
+    "RB-03",
+    "RB-04",
+    "RB-05"
+   ],
+   "nonBossScale": {
+    "hp": 1,
+    "damage": 0.7
+   },
+   "soloMinLevel": 15,
+   "soloStoryMinLevel": 14,
+   "soloRecommendedElement": "earth",
+   "soloAllowed": true
+  },
+  "amberheart": {
+   "entranceMap": "AH-06",
+   "npcId": "amberheart_keeper",
+   "enterCommand": "world.enter_amberheart",
+   "exitCommand": "world.leave_dungeon",
+   "keys": [
+    "amberheart_initiate_key",
+    "amberheart_vault_key"
+   ],
+   "questKey": "first_amberheart_key",
+   "expeditionQuest": "amberheart_expedition",
+   "rooms": [
+    "AV-01",
+    "AV-02",
+    "AV-03",
+    "AV-04",
+    "AV-05"
+   ],
+   "nonBossScale": {
+    "hp": 1.5,
+    "damage": 1.2
+   },
+   "soloMinLevel": 22,
+   "soloStoryMinLevel": 22,
+   "soloRecommendedElement": null,
+   "soloAllowed": false
+  },
+  "crownless": {
+   "entranceMap": "PB-06",
+   "npcId": "ivory_custodian",
+   "enterCommand": "world.enter_crownless",
+   "exitCommand": "world.leave_dungeon",
+   "keys": [
+    "crownless_initiate_key",
+    "crownless_sanctuary_key"
+   ],
+   "questKey": "first_crownless_key",
+   "expeditionQuest": "crownless_expedition",
+   "rooms": [
+    "CS-01",
+    "CS-02",
+    "CS-03",
+    "CS-04",
+    "CS-05"
+   ],
+   "nonBossScale": {
+    "hp": 1.3,
+    "damage": 1
+   },
+   "soloMinLevel": 28,
+   "soloStoryMinLevel": 28,
+   "soloRecommendedElement": null,
+   "soloAllowed": false
+  }
+ }
+}
