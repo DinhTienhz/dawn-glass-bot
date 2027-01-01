@@ -39,6 +39,9 @@ bot/
   run_bot.sh                 Convenience launcher
   tests/test_bot.py          Offline unit tests
   data/                      Static extracted game data (no credentials)
+dashboard/
+  board_view.py              "DawnGlass — LIVE STATUS" dashboard view (read-only)
+  app.py                     Minimal local HTTP server for /board
 ```
 
 ## Requirements
@@ -73,8 +76,31 @@ Paths can be overridden with environment variables:
 | `DAWNGLASS_WALLET_KEY_PATH` | Override `wallet.key` path |
 | `DAWNGLASS_EXPECTED_WALLET_ADDRESS` | Expected login wallet address |
 | `DAWNGLASS_STATE_DIR` / `DAWNGLASS_LOGS_DIR` | Runtime state/log directories |
+| `DAWNGLASS_BOT_ROOT` | Bot runtime root (used by config and dashboard) |
+| `DAWNGLASS_LOGS_FILE` | Override event log path read by the dashboard |
+| `DAWNGLASS_GOLD_EXCHANGE_STATE` | Optional Gold Exchange state JSON for the dashboard panel |
+| `DAWNGLASS_DASHBOARD_HOST` / `DAWNGLASS_DASHBOARD_PORT` | Dashboard bind address (default `127.0.0.1:8899`) |
 | `DAWNGLASS_ACTIVE_START` / `DAWNGLASS_ACTIVE_END` | Active window `HH:MM` (default `07:10`–`02:10`) |
 | `DAWNGLASS_PYTHON` | Python interpreter used by `run_bot.sh` |
+
+## Dashboard ("DawnGlass — LIVE STATUS")
+
+A read-only dashboard view of the bot state, logs, market, craft and optional Gold
+Exchange state is included under `dashboard/`. It never reads credentials and redacts
+wallet addresses/emails/tokens before rendering.
+
+```bash
+# Serve locally at http://127.0.0.1:8899/board
+python3 dashboard/app.py
+
+# Custom port and bot root
+DAWNGLASS_DASHBOARD_PORT=9000 DAWNGLASS_BOT_ROOT=/path/to/bot python3 dashboard/app.py
+```
+
+Endpoints: `/board`, `/api/board`, `/api/board/logs`, `/healthz`. The server is
+read-only and binds to localhost by default; do not expose it publicly without
+your own authentication/reverse-proxy setup. Systemd service/timer status is shown
+when `systemctl --user` is available, otherwise the UI degrades gracefully.
 
 ## Running
 
